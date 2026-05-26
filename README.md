@@ -1,0 +1,2 @@
+# paper_synthesizer
+从全网资料中发现并萃取科研文献精华的Workbuddy skill
